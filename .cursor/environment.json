@@ -1,13 +1,11 @@
 {
   "name": "blockchain-energy-mergerandacquisition",
-  "build": {
-    "dockerfile": "Dockerfile"
-  },
-  "install": "export PATH=\"/usr/local/bin:$PATH\" && node -v && git config --global url.\"https://github.com/\".insteadOf \"git://github.com/\" && cd ipfs && npm ci --ignore-scripts",
+  "install": "bash .cursor/setup.sh",
   "terminals": [
     {
       "name": "react-dev-server",
-      "command": "export PATH=\"/usr/local/bin:$PATH\" && cd ipfs && BROWSER=none HOST=0.0.0.0 PORT=3000 npm start"
+      "command": "bash .cursor/run-dev.sh",
+      "description": "React development server for the ipfs/ dApp frontend, served on http://localhost:3000"
     }
   ],
   "ports": [
