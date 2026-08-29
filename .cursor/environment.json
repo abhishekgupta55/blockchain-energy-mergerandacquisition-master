@@ -1,0 +1,17 @@
+{
+  "name": "blockchain-energy-mergerandacquisition",
+  "install": "bash .cursor/setup.sh",
+  "terminals": [
+    {
+      "name": "react-dev-server",
+      "command": "bash .cursor/run-dev.sh",
+      "description": "React development server for the ipfs/ dApp frontend, served on http://localhost:3000"
+    }
+  ],
+  "ports": [
+    {
+      "name": "react-dev-server",
+      "port": 3000
+    }
+  ]
+}
