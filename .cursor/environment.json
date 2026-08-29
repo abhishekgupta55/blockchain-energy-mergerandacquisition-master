@@ -1,0 +1,19 @@
+{
+  "name": "blockchain-energy-mergerandacquisition",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "install": "export PATH=\"/usr/local/bin:$PATH\" && node -v && git config --global url.\"https://github.com/\".insteadOf \"git://github.com/\" && cd ipfs && npm ci --ignore-scripts",
+  "terminals": [
+    {
+      "name": "react-dev-server",
+      "command": "export PATH=\"/usr/local/bin:$PATH\" && cd ipfs && BROWSER=none HOST=0.0.0.0 PORT=3000 npm start"
+    }
+  ],
+  "ports": [
+    {
+      "name": "react-dev-server",
+      "port": 3000
+    }
+  ]
+}
